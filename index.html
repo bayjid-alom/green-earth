@@ -33,7 +33,7 @@
 
             <!-- Categories container (left side)-->
             <div
-                class="font-bold bg-white border-t border-t-green-500 border-t-3 card-body shadow rounded-md text-2xl col-span-3 sticky">
+                class="font-bold bg-white border-t border-t-green-500 border-t-3 card-body shadow rounded-md text-2xl col-span-full md:col-span-3 sticky m-3 md:m-0">
                 <h2 class="font-bold text-2xl text-left m-2">Categories</h2>
 
                 <div class="space-y-3">
@@ -54,7 +54,7 @@
 
 
             <!-- Cards  (center)-->
-            <div class="rounded-xl bg-white shadow-sm col-span-6">
+            <div class="rounded-xl bg-white shadow-sm col-span-full md:col-span-6">
 
                 <!-- Loading Spinner -->
                 <div id="loading-spinner" class="h-[60vh] flex justify-center items-center hidden">
@@ -63,7 +63,7 @@
 
 
                 <!-- Trees will rendered -->
-                <div id="treesContainer" class="grid grid-cols-1 md:grid-cols-3 gap-2">
+                <div id="treesContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5 m-3 md:m-0">
 
                     <!-- dynamically added here -->
                 </div>
@@ -74,7 +74,7 @@
 
 
             <!-- cart (right side) -->
-            <div class="bg-white col-span-3 rounded-md shadow-sm">
+            <div class="bg-white col-span-full md:col-span-3 rounded-md shadow-sm m-3 md:m-0">
                 <h2 class="mb-2 mt-1 m-2 text-left font-semibold text-xl "><i class="fa-solid fa-cart-shopping"></i>
                     Cart
                 </h2>
@@ -101,7 +101,8 @@
 
 
                     <!-- Total amount -->
-                    <div id="" class="flex justify-between font-bold items-center bg-green-50 rounded-lg p-4 border-l-3 border-l-green-400 my-3">
+                    <div id=""
+                        class="flex justify-between font-bold items-center bg-green-50 rounded-lg p-4 border-l-3 border-l-green-400 my-3">
                         <span>Total :</span>
                         <span id="total-price">0 TK</span>
                     </div>
@@ -120,7 +121,7 @@
 
 
 
-  
+
 
 
 
